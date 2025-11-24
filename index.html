@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taquitos Santa Fe - Auténtica Comida Mexicana</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+        header {
+            background-color: #a52a2a; /* Rojo oscuro/Café - Color de marca */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        h2 {
+            color: #a52a2a;
+            border-bottom: 2px solid #a52a2a;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+        .fundadores, .producto-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: white;
+            border-radius: 5px;
+        }
+        .contacto-info a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        .producto-item h3 {
+            color: #d9534f; /* Color para destacar el nombre del producto */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TAQUITOS SANTA FE</h1>
+        <p>EST. 2025</p>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#menu">Menú</a>
+            <a href="#historia">Historia</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#citas">Reservar/Pedir</a>
+        </nav>
+    </header>
+
+    <div class="container" id="inicio">
+        
+        <div id="imagen-encabezado">
+            <img src="data:image/jpeg;base64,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" 
+                 alt="Taquitos Santa Fe - Banner de Tacos" 
+                 style="width: 100%; height: 250px; object-fit: cover; display: block;">
+        </div>
+
+        <section>
+            <h2>🌮 ¡Bienvenidos!</h2>
+            <p>Descubre el auténtico sabor mexicano con ingredientes de la más alta calidad. Somos la taquería preferida de Santa Fe y Toluca.</p>
+            <p>Te invitamos a probar el sabor de nuestra visión!</p>
+        </section>
+
+        <section id="menu">
+            <h2>📜 Nuestro Menú - La Experiencia Rib Eye</h2>
+            <p>Nuestros tacos son una obra maestra de sabor, utilizando solo **Carne Rib Eye** de la más alta calidad y envueltos en auténticas **Tortillas de Maíz Azul**. El toque final lo dan nuestra **Salsa Ahumada** (Receta Especial), **Cebolla Encurtida** y el delicioso **Queso Artesanal**.</p>
+            
+            <div class="producto-item">
+                <h3>⭐ Orden de Tacos (3 piezas)</h3>
+                <p>Nuestra especialidad para degustar: tres tacos preparados a la perfección. La combinación ideal de nuestra carne premium, el cremoso queso artesanal y el toque único de la cebolla encurtida.</p>
+                <p><strong>Precio: $150 MXN</strong></p>
+            </div>
+            
+            <div class="producto-item">
+                <h3>Medio Kilo (Para llevar o compartir)</h3>
+                <p>Perfecto para una comida completa o para compartir con un acompañante. Recibe 500 gramos de carne Rib Eye y todos los ingredientes por separado para que armes tus tacos a tu gusto.</p>
+                <p><strong>Precio: $250 MXN</strong></p>
+            </div>
+
+            <div class="producto-item">
+                <h3>Kilo (La Fiesta Completa)</h3>
+                <p>La mejor opción para reuniones o el apetito más grande. Incluye 1 kilo de nuestra Carne Rib Eye y todos nuestros ingredientes premium en la cantidad necesaria para satisfacer a un grupo.</p>
+                <p><strong>Precio: $490 MXN</strong></p>
+            </div>
+
+            <div class="producto-item">
+                <h3>Corte de Carne Premium (300g)</h3>
+                <p>Para el amante de la carne. Un corte selecto de Rib Eye de 300 gramos, cocinado a tu término preferido, ideal para disfrutar al plato o en tacos.</p>
+                <p><strong>Precio: $350 MXN</strong></p>
+            </div>
+        </section>
+
+        <section id="historia">
+            <h2>📖 Nuestra Historia</h2>
+            <p>Taquitos Santa Fe nace de una visión compartida entre un grupo de amigos interesados por elevar la experiencia del taco en la zona de Santa Fe y Toluca.</p>
+            <p>Nuestra misión es ofrecer los tacos más auténticos y deliciosos, utilizando ingredientes de la más alta calidad y brindando siempre un servicio rápido y amable. Buscamos ser el referente de la auténtica comida mexicana de calidad.</p>
+            
+            <h3>Fundadores</h3>
+            <div class="fundadores">
+                <ul>
+                    <li>Romina Salgado Reyes</li>
+                    <li>Ángel López Huerta</li>
+                    <li>Alexander Cárdenas Cruz</li>
+                    <li>Zoe Leandro Castañeda Valencia</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>📞 Contacto y Ubicación</h2>
+            <div class="contacto-info">
+                <p><strong>Ubicación:</strong> Estamos en la zona de Santa Fe, Toluca. (¡Pronto abriremos nuestra ubicación!) </p>
+                <p><strong>Teléfono/WhatsApp:</strong> <a href="https://wa.me/525512345678" target="_blank">Envíanos un mensaje (7291803700)</a></p>
+                <p><strong>Mapa:</strong> <a href="https://maps.google.com/?q=Santa+Fe+Toluca" target="_blank">Ver en Google Maps</a></p>
+            </div>
+        </section>
+
+        <section id="citas">
+            <h2>🏍️ Agendar Pedido y Distribución</h2>
+            <p>Puedes ordenar y agendar tu pedido para recoger o para envío. Nuestra distribución se realiza por medio de **Uber**.</p>
+            
+            <p>
+                <a href="#" target="_blank" style="padding: 10px 20px; background-color: #008000; color: white; text-decoration: none; border-radius: 5px; display: inline-block;">Hacer un Pedido Ahora (Vía Uber)</a>
+            </p>
+        </section>
+    </div>
+
+    <footer>
+        <p style="text-align: center; padding: 20px; font-size: 0.8em;">© 2025 Taquitos Santa Fe. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
